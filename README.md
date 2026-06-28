@@ -4,4 +4,4 @@
 
 ### Hello, what has been the highlight of your day?
 
-I'm Mitchell. I studied computer science with a major in software development and I love creating things as much as I enjoy breaking them to see how they work. Problem solving is what I do best.
+I’m a Computer Science graduate who enjoys pulling things apart, figuring out why they broke, and putting them back together better than before. I enjoy backend systems, security, automation, game development, and the kind of problems that make you stare at the screen for ten minutes before everything suddenly clicks.
